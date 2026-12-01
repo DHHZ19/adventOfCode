@@ -4,3 +4,5 @@ package-lock.json
 package.json
 .Prettierrc
 .idea
+!/package.json
+!/package-lock.json
